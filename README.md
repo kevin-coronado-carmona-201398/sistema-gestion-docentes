@@ -1,19 +1,21 @@
 # Sistema de Gestión de Cursos e Información Académica de Docentes
 
-## MATERIA:
+Sistema web para la administración de academias, docentes, materias, niveles de dominio y asignaciones académicas. Desarrollado con Node.js, Express y SQLite.
 
-Desarrollo Rápido de Aplicaciones
+---
 
-## DOCENTE:
+## Información académica
 
-Jesús Alejandro Flores Hernandez
+| Dato | Información |
+|---|---|
+| **Materia** | Desarrollo Rápido de Aplicaciones |
+| **Docente** | Jesús Alejandro Flores Hernandez |
+| **Equipo** | Kevin Coronado Carmona, 201398 |
+| | Santiago Luna Santiago, 204107 |
+| | Carlos Andrés Zapata Córdova, 231145 |
+| | Manuel Jesus Gomez Perez, 220394 |
 
-## EQUIPO:
-
-Kevin Coronado Carmona - 201398
-Santiago Luna Santiago - 204107
-Carlos Andrés Zapata Córdova - 231145
-Manuel Jesus Gomez Perez - 220394
+---
 
 # SETUP
 Esta guía explica cómo descargar, instalar, configurar y ejecutar el proyecto en un equipo de desarrollo. La aplicación utiliza Node.js, Express y SQLite. La interfaz se sirve por separado mediante un servidor estático y se comunica con la API local.
