@@ -1,5 +1,21 @@
-# SETUP — Sistema de Gestión de Información Académica de Docentes
+# Sistema de Gestión de Cursos e Información Académica de Docentes
 
+## MATERIA:
+
+Desarrollo Rápido de Aplicaciones
+
+## DOCENTE:
+
+Jesús Alejandro Flores Hernandez
+
+## EQUIPO:
+
+Kevin Coronado Carmona - 201398
+Santiago Luna Santiago - 204107
+Carlos Andrés Zapata Córdova - 231145
+Manuel Jesus Gomez Perez - 220394
+
+# SETUP
 Esta guía explica cómo descargar, instalar, configurar y ejecutar el proyecto en un equipo de desarrollo. La aplicación utiliza Node.js, Express y SQLite. La interfaz se sirve por separado mediante un servidor estático y se comunica con la API local.
 
 La base inicial `db/app.db` se incluye en el repositorio para facilitar la ejecución. En una instalación normal no es necesario crear manualmente la base de datos ni ejecutar scripts de inicialización.
